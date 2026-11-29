@@ -6052,7 +6052,7 @@
 	quest.4D530BE993555EA0.quest_desc: [
 		"&dSynaptium&r is the pack's menril-free path. In a &6Create&r Mixer over a heated &6Blaze Burner&r, &e1 Cobalt Ingot&r, &e2 Copper Ingots&r, &e1 Nether Quartz&r and &e1 Amethyst Shard&r make &b4 ingots&r."
 		""
-		"Or alloy it in a &6Modern Foundry&r Scorched Alloyer: &b90 mB&r each of cobalt, copper and amethyst bronze plus &b100 mB&r quartz make &b360 mB&r, at &b950°C&r."
+		"Or alloy it in a &6Modern Foundry&r Scorched Alloyer: &b90 mB&r cobalt, &b180 mB&r amethyst bronze and &b100 mB&r quartz make &b360 mB&r, at &b950°C&r or hotter. Melt &eAmethyst Bronze&r ingots rather than loose copper: copper, cobalt and quartz together make Hepatizon instead."
 		""
 		"&7Cobalt comes from the Nether (see the Modern Foundry chapter). Synaptium never turns into menril: it stands in for it.&r"
 	]
