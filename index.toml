@@ -2212,8 +2212,8 @@ hash = "d4eb15bbb7ad77b86a1f7c63cf260dd8419892626b8a8eb3055b5373f0569ec6"
 metafile = true
 
 [[files]]
-file = "mods/isitcore-4.0.5.jar"
-hash = "fb2a8c4a1e715e1c710b4898e887f114698d43f89f3dacfb23df10f25072857c"
+file = "mods/isitcore-4.0.6.jar"
+hash = "8a18a95cf7ae61e91d8d047495f13667a9e0a955b908a02dff3fdba37c911f21"
 
 [[files]]
 file = "mods/isitemi-1.2.1.jar"
