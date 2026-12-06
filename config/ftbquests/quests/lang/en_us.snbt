@@ -4652,7 +4652,7 @@
 	quest.3C30F84FAF9967E3.title: "&8Spooky Scary Skulls"
 	quest.3C6CEB36C124499B.quest_desc: [
 		"&6IsItExpansions&r lets Create run most of Theurgy's processes. EMI lists them under Create's Mixing and Compacting:"
-		"&eCalcination&r (salt): Mixer over a &cheated&r Basin. &eDistillation&r (mercury): Mechanical Press over a &cheated&r Basin."
+		"&eCalcination&r (salt): Mixer over a &cheated&r Basin with no fluid in it. &eDistillation&r (mercury): Mechanical Press over a &cheated&r Basin."
 		"&eLiquefaction&r (sulfur): Mixer, unheated, with &eSal Ammoniac&r in the Basin. &eFermentation&r and &eDigestion&r (niter): Mixer, unheated, with the fluid the vat would use."
 		""
 		"Incubation, reformation and the accumulator stay Theurgy-only. &7Heat comes from a Blaze Burner under the Basin.&r"
